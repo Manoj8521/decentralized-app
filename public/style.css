@@ -1,0 +1,27 @@
+.navbar .nav-link {
+  color: blue;
+}
+
+.navbar .nav-link:hover {
+  color: darkblue;
+}
+
+a{
+    color: rgb(35, 42, 42) !important;;
+}
+.margin-bottom-15{
+    margin-bottom: 15px;
+}
+.heading{
+    text-align: center;
+}
+.question-list{
+  border: 2px solid #ddd !important;
+  margin: 10px !important;
+  padding: 15px !important;
+}
+
+.question-list a{
+  font-size: 12px;
+  text-decoration: none;
+}
